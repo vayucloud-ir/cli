@@ -1,12 +1,14 @@
 {
   "name": "@vayucloud/cli",
   "description": "Official CLI for VayuCloud",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "author": "VayuCloud",
   "bin": {
-    "vayu": "./bin/run.js"
+    "vayu": "bin/run.js"
   },
-  "bugs": "https://github.com/vayucloud-ir/cli/issues",
+  "bugs": {
+    "url": "https://github.com/vayucloud-ir/cli/issues"
+  },
   "dependencies": {
     "@oclif/core": "^4",
     "@oclif/plugin-help": "^6",
@@ -72,7 +74,10 @@
       }
     }
   },
-  "repository": "vayucloud-ir/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vayucloud-ir/cli.git"
+  },
   "scripts": {
     "build": "shx rm -rf dist && tsc -b",
     "lint": "eslint",
